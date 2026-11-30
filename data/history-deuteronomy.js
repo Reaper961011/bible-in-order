@@ -1,0 +1,76 @@
+(function () {
+  // Historical background for Deuteronomy, written once and attached to moments by `historyIds`. Same rules as data/history.js, data/history-exodus.js
+  // and data/history-leviticus-numbers.js: every cited verse was read against its sentence, disputed points are shown as disputed with no verdict,
+  // readings that belong to a tradition are said to be readings, and what the text does not say is said. No item dates the exodus, and none carries a
+  // dateLabel. The date of the book of Deuteronomy, and its link with Josiah’s book of the law, are shown as competing views only.
+  // Sources were search summaries and reference pages (named in docs/fix-list.md under "Deuteronomy review"), not editions or excavation reports.
+  const history = [
+    {
+      id: 'treaty-forms-and-deuteronomy',
+      title: 'Treaties between kings, and the shape of Deuteronomy',
+      kind: 'political',
+      confidence: 'low',
+      text: 'Kings of the ancient Near East made treaties with the peoples under them, and the surviving texts follow patterns: a statement of what the great king has done, the rules the lesser party must keep, witnesses, and a closing list of blessings and curses. Many scholars have set Deuteronomy beside them, since it too recalls what the LORD has done (chapters 1 to 4), sets out the rules (5 to 26), calls heaven and earth as witnesses (30:19, 31:28), and sets out blessings and curses near the end (27 and 28). Which treaties it resembles most is debated. Scholars such as Mendenhall and Kitchen have argued that the pattern is closest to Hittite treaties of the second millennium BC, and so can be early, while others hold that the closest match is Assyrian. The best-known Assyrian example is the succession treaty of Esarhaddon, issued in 672 BC to secure the succession of his sons Ashurbanipal in Assyria and Shamash-shum-ukin in Babylon. Copies survive from Nimrud and Tell Tayinat. Scholars who favour a link point to the order of the curses in chapter 28 and to the curse that the sky will be bronze and the ground iron (28:23), and some, such as Weinfeld, Steymans and Otto, argue that parts of Deuteronomy 13 and 28 depend on the Assyrian text, so that they could not be earlier than the seventh century BC. Others reply that curses of this kind were common over a long time and could have come from any Assyrian oath, or be Israel’s own, and that the Sefire treaties are closer to the Hittite pattern in some ways. The comparison shows that Israel shared a way of speaking of covenant with its neighbours. It does not settle when the book was written, and this site does not choose. The Exodus History item on treaty forms and Sinai is the earlier part of this question.',
+      refs: ['Deuteronomy 28:15-24', 'Deuteronomy 30:15-20', 'Deuteronomy 31:24-29', 'Exodus 24:3-8']
+    },
+    {
+      id: 'shema-mezuzah-tefillin',
+      title: 'The Shema, the mezuzah and the tefillin',
+      kind: 'religious-practice',
+      confidence: 'medium',
+      text: 'Deuteronomy 6:4-9 tells Israel to love the LORD, to keep his words in the heart, to bind them as a sign on the hand and frontlets between the eyes, and to write them on the doorposts and gates. Jewish practice has long taken this literally: the words are written on parchment and enclosed in the small boxes called tefillin worn on the arm and head, and in the mezuzah fixed to the doorpost. The Dead Sea Scrolls show the practice in the last centuries BC. Tefillin and mezuzot found near Qumran hold passages from Exodus and Deuteronomy; Many of the tefillin preserve the two paragraphs of the Shema (Deuteronomy 6:4-9 and 11:13-21) and two passages from Exodus 13:1-16, in varying order. Some mezuzot preserve the two Shema paragraphs, and some also contain the Ten Commandments. The Nash Papyrus, a manuscript of about 150 to 100 BC bought in Egypt and now in Cambridge, has the Ten Commandments followed by the opening of the Shema. It was first read as a prayer text, and has since been suggested to come from a phylactery. Some readers, ancient and modern, take the verses as a figure of speech for keeping the words close in all one does, and the text does not say which is meant. In the Gospels, Jesus names the Shema’s first command, to love the LORD, as the greatest (Mark 12:28-30), and Christian readers hold that one God in three persons is consistent with “the LORD is one,” which Jewish readers do not accept. The site sets out both readings and does not decide between them.',
+      refs: ['Deuteronomy 6:4-9', 'Deuteronomy 11:13-21', 'Exodus 13:1-10', 'Mark 12:28-31']
+    },
+    {
+      id: 'king-prophet-and-judge',
+      title: 'The judge, the king and the prophet',
+      kind: 'political',
+      confidence: 'medium',
+      text: 'Deuteronomy 16:18 to 18:22 tells Israel to appoint local judges and officers. Difficult cases go to the Levitical priests and judge at the chosen place. It also prescribes support for the Levites, limits the king’s power and gives tests for prophets. The king is subject to the law in 17:14-20. He is to be chosen by the LORD, from among his own people, and he is not to gather many horses, wives, silver or gold; he is to write out a copy of the law and read it all his days so that his heart is not lifted above his brothers. Dominik Markl has called this an “anti-king,” since kings in Egypt and Mesopotamia were praised for just the power, wives and wealth that the passage limits, and other scholars such as Reinhard Müller read it as limiting the king’s power so that he is the first among equals under the law. Others caution that the books of Samuel and Kings do not show kings who kept to it, and the passage’s date, and whether it is a plan or a protest, is debated. The passage also describes the work of a prophet. Moses says the LORD will raise up a prophet like him (18:15-19), and gives a test: a prophet whose word does not come true is not the LORD’s (18:22). Chapter 13 adds that a prophet whose sign does come true is still false if he leads Israel to other gods. Jewish tradition has read 18:15 as the promise of prophets after Moses, and Christian readers apply it to Jesus (Acts 3:22-23).',
+      refs: ['Deuteronomy 16:18-20', 'Deuteronomy 17:14-20', 'Deuteronomy 18:15-22', 'Deuteronomy 13:1-5', '1 Kings 11:1-8']
+    },
+    {
+      id: 'centralised-worship-and-josiah',
+      title: 'One place of worship, King Josiah, and when Deuteronomy was written',
+      kind: 'political',
+      confidence: 'low',
+      text: 'Deuteronomy 12 tells Israel to destroy the nations’ places of worship and bring sacrifices to the place the LORD chooses. The books of Kings tell of two kings of Judah who acted against the high places. Hezekiah “removed the high places” and broke the bronze serpent (2 Kings 18:4). The high priest Hilkiah tells the scribe Shaphan he has found the book of the law. Shaphan reads it to Josiah, who tears his clothes. Later Josiah reads it to the people, renews the covenant and defiles or demolishes local places of worship (2 Kings 22:8 to 23:25). Since Wilhelm de Wette in 1805, many scholars have held that the book found was Deuteronomy or an early form of it, and that the core of the book was written in the seventh century BC, not necessarily in its present form. Others hold that the book is older, and that the commands in it were known long before Josiah and rarely carried out. The traditional Jewish and Christian view is that Moses wrote the book (Deuteronomy 31:9, 31:24), with the last verses added after his death. Some scholars question whether Josiah’s reform happened as Kings tells it, or whether the book found was Deuteronomy at all. Archaeology bears on the question without settling it. Aharoni dated the closing of the Israelite temple at Arad in two stages, under Hezekiah and Josiah, and a large horned altar was found taken apart in a wall at Beersheba, but Herzog’s later work holds that the later stage at Arad is doubtful and that the closing under Hezekiah is better supported, and the dating of both sites is contested. The Samaritans read “the place” as Mount Gerizim, and Jews and most Christians as Jerusalem. The date of the book is debated, and the views are set side by side here; this site does not choose among them.',
+      refs: ['Deuteronomy 12:1-14', '2 Kings 18:1-4', '2 Kings 22:8-13', '2 Kings 23:4-14', 'Deuteronomy 31:9-13']
+    },
+    {
+      id: 'release-year-and-debt-slavery',
+      title: 'The year of release and the servant who goes free',
+      kind: 'social',
+      confidence: 'medium',
+      text: 'Deuteronomy 15 gives separate rules for debts and for Hebrew men and women sold into service. Every seventh year, a creditor is to release what a fellow Israelite owes him (15:1-3), and a Hebrew man or woman who has been sold as a servant is to go free in the seventh year, with a gift from the flock, the threshing floor and the winepress, since Israel was a slave in Egypt (15:12-15). A servant who loves his master’s house may choose to stay, and his ear is pierced with an awl against the door (15:16-17). The same chapter says there should be no poor among them (15:4), and that the poor will never cease from the land (15:11). The laws can be set beside others. Exodus 21:2-6 has a male servant free in the seventh year, and Leviticus 25:39-43 has an Israelite servant go free in the jubilee. Leviticus 25 also allows foreigners to be held as slaves (Leviticus 25:44-46), which Deuteronomy 15 does not mention. Deuteronomy explicitly grants release after six years to both men and women and requires a gift on release (15:12-15). Rulers in Babylonia also issued edicts that cancelled debts, as the History item on the jubilee and release edicts says. Scholars debate whether the release in 15:1-3 cancelled a debt or only paused its collection, and whether the laws were ever kept as written. Jewish teachers later worked out how to make loans safe when the seventh year came, from general knowledge of the Mishnah and not checked here. Jewish and Christian readers have also read these laws differently on how far they apply to lending today. The laws on slaves and servants are among the hardest in the Bible, and this site shows them without softening, beside the other slavery items.',
+      refs: ['Deuteronomy 15:1-11', 'Deuteronomy 15:12-18', 'Exodus 21:2-6', 'Leviticus 25:39-46']
+    },
+    {
+      id: 'plains-of-moab-and-nebo',
+      title: 'The plains of Moab, Mount Nebo and Pisgah',
+      kind: 'geographic',
+      confidence: 'low',
+      text: 'Moses gives the main speeches on the plains of Moab, east of the Jordan and opposite Jericho (Numbers 22:1, Deuteronomy 1:5). He climbs Mount Nebo in the final chapter (34:1). The text says that Nebo is “in the land of Moab, that is across from Jericho” (32:49), in the range of Abarim, and that the top of it is called Pisgah (34:1). From it the LORD shows Moses the land. The mountain traditionally shown to visitors has two peaks, Siyagha and, about two and a half kilometres to the south-east, Mukhayyat. Khirbet al-Mukhayyat is usually taken to be the site of the town called Nebo in Numbers 32:3 and 32:38. The Mesha Stele, a Moabite inscription that most scholars date to the ninth century BC, says that Mesha took Nebo from Israel. The Memorial Church of Moses on Siyagha dates from the Byzantine period, and no significant Iron Age remains are reported on the mountain itself, so the mountain’s link to Moses rests on the text and on later tradition, and not on finds. The account places Moses’ burial in a valley opposite Beth Peor (34:6). Beth Peor’s precise location is uncertain. These are the usual placings from reference works, and the text does not itself say how far the plains, the peak and the town lay from each other. The tomb of Moses is unknown, as 34:6 says.',
+      refs: ['Deuteronomy 32:48-52', 'Deuteronomy 34:1-6', 'Numbers 32:1-5', 'Numbers 33:47-49']
+    },
+    {
+      id: 'song-of-moses-and-the-sons-of-god',
+      title: 'The Song of Moses and “the sons of God” (32:8)',
+      kind: 'religious-practice',
+      confidence: 'low',
+      text: 'The Song of Moses says that when the Most High gave the nations their inheritance and divided humankind, he set the bounds of the peoples “according to the number of the children of Israel,” and identifies Israel as the LORD’s portion (Deuteronomy 32:8-9). That is the reading of the Hebrew text the translation on this site follows, the Masoretic text. A copy of Deuteronomy found at Qumran, called 4QDeut-j, has “sons of God” in place of “children of Israel,” and the Greek Septuagint has “angels of God” or “sons of God,” depending on the manuscript. Some scholars read the scroll variant as implying that each nation was allotted to a heavenly being, with Israel as the LORD’s portion. Psalm 82:1 and Job 1:6 offer parallels for a heavenly assembly. Scholars differ on which reading is older. Some, such as Hendel, hold that the Hebrew text was changed later because the older reading sounded as though there were other gods, while others, such as Heiser, hold that “sons of God” fits the nations of Genesis 10 and 11 better. Others defend the Hebrew text. The question touches how Israel in the earliest period understood the other gods of the nations, which Deuteronomy 4:19 and 4:35 also raise. The Song’s verses are quoted in the New Testament (Romans 10:19, 12:19 and Hebrews 10:30). The text of 32:43 also varies between the manuscripts, and is not discussed here. This site shows the readings and does not decide.',
+      refs: ['Deuteronomy 32:1-9', 'Psalm 82:1-8', 'Job 1:6-8', 'Romans 12:17-21']
+    },
+    {
+      id: 'egypt-and-canaan-water',
+      title: 'Watered with the foot: Egypt’s fields and Canaan’s rain',
+      kind: 'geographic',
+      confidence: 'low',
+      text: 'Moses tells Israel that the land they are entering “isn’t like the land of Egypt”, where they “sowed your seed and watered it with your foot, as a garden of herbs”, but is “a land of hills and valleys which drinks water from the rain of the sky” (Deuteronomy 11:10-11). Egypt’s farming depended on the Nile and on irrigation, while Canaan’s depended on rain, and that is the contrast the passage draws. What “watered it with your foot” means is unclear. Commentators have suggested that it refers to opening and closing the small gates of irrigation channels with the foot, or to the labour of carrying water, and some have suggested a foot-driven water-lifting device; the verse does not say which. Some web pages cite particular tomb reliefs, and terraces and cisterns excavated in Canaan, as showing this, but those claims were not checked against excavation reports and are left out. The verse also gives a reason for the rain: the LORD’s eyes are on the land from the beginning of the year to its end (11:12), and the chapter goes on to make the rain depend on Israel’s obedience (11:13-17). The text does not say that Egypt’s way of farming was worse, only that it was different. This item rests on commentary notes and reference pages.',
+      refs: ['Deuteronomy 11:10-12', 'Deuteronomy 11:1-32']
+    }
+  ];
+  const api = { history };
+  if (typeof module !== 'undefined') module.exports = api;
+  else window.BT.history = (window.BT.history || []).concat(history);
+})();

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Bible in Order — Creation</title>
+  <meta name="description" content="A chronological timeline of the Bible, starting with Creation (Genesis 1–2), with links to the ESV.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%231d5a50'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/atmosphere.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/miracles.css">
+  <link rel="stylesheet" href="css/miracles-ot.css">
+  <link rel="stylesheet" href="css/era-landmark.css">
+  <link rel="stylesheet" href="css/wiki.css">
+  <link rel="stylesheet" href="css/people.css">
+  <link rel="stylesheet" href="css/bible-index.css">
+  <link rel="stylesheet" href="css/ot-timeline.css">
+</head>
+<body data-dating="traditional">
+  <a class="skip" href="#timeline">Skip to the timeline</a>
+
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <h1 class="brand">The Bible, in Order</h1>
+    <div class="tools">
+      <button type="button" id="index-toggle" class="tool tool-index" aria-pressed="false" aria-controls="bible-index">Books</button>
+      <button type="button" id="ot-open" class="tool" aria-label="Old Testament Reference: dates, evidence and books" title="A reference by date, evidence and book"><span class="tool-long">OT Reference</span><span class="tool-short">Ref</span></button>
+      <button type="button" id="people-open" class="tool">People</button>
+      <button type="button" id="search-open" class="tool" aria-label="Search (Ctrl+K)">Search <kbd>Ctrl K</kbd></button>
+      <button type="button" id="dating-toggle" class="tool" aria-pressed="true" title="Show approximate calendar dates">Dates</button>
+    </div>
+  </header>
+
+  <nav id="bible-index" aria-label="Bible index">
+    <p class="bi-title">The Bible</p>
+    <div class="bi-scroll"></div>
+  </nav>
+  <div id="bible-pop" class="bi-pop" role="tooltip" hidden></div>
+
+  <main id="timeline" tabindex="-1">
+    <nav id="line" aria-label="Timeline of events"></nav>
+    <section id="detail-host"></section>
+    <section id="ot-view" aria-label="Old Testament Reference" hidden></section>
+    <section id="people-view" aria-label="People" hidden></section>
+  </main>
+
+  <aside class="panel" id="entry-panel" role="dialog" aria-modal="true" aria-labelledby="entry-title" hidden>
+    <div class="panel-inner" id="entry-body"></div>
+  </aside>
+
+  <div class="search" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search" hidden>
+    <div class="search-box">
+      <input id="search-input" type="search" placeholder="Search moments, people, places, words…" autocomplete="off" aria-controls="search-results">
+      <ul id="search-results" role="listbox"></ul>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <p id="web-attribution">Bible passages you open on this site are the World English Bible (WEB), which is in the public domain (<a href="https://ebible.org/web/" rel="noopener" target="_blank">ebible.org/web</a>). The text is unchanged apart from spacing.</p>
+    <p id="esv-attribution">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. ESV Text Edition: 2025. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language. Used by permission. All rights reserved. Passages link to <a href="https://www.esv.org/" rel="noopener" target="_blank">esv.org</a>.</p>
+    <p>Approximate calendar dates are one traditional reckoning and are labelled as approximate. The Bible itself gives ages and counts, not calendar dates.</p>
+  </footer>
+
+  <script src="js/util.js"></script>
+  <script src="js/pane.js"></script>
+  <script src="data/entries.js"></script>
+  <script src="data/people-beginnings.js"></script>
+  <script src="data/people-genesis.js"></script>
+  <script src="data/people-genesis-2.js"></script>
+  <script src="data/people-genesis-3.js"></script>
+  <script src="data/people-exodus.js"></script>
+  <script src="data/people-leviticus-numbers.js"></script>
+  <script src="data/people-joshua.js"></script>
+  <script src="data/moment-kit.js"></script>
+  <script src="data/people-judges.js"></script>
+  <script src="data/people-ruth-samuel.js"></script>
+  <script src="data/people-kings.js"></script>
+  <script src="data/people-prophets.js"></script>
+  <script src="data/people-return.js"></script>
+  <script src="data/evidence.js"></script>
+  <script src="data/evidence-genesis.js"></script>
+  <script src="data/evidence-exodus.js"></script>
+  <script src="data/evidence-leviticus-numbers.js"></script>
+  <script src="data/evidence-deuteronomy.js"></script>
+  <script src="data/evidence-joshua.js"></script>
+  <script src="data/evidence-judges.js"></script>
+  <script src="data/evidence-samuel.js"></script>
+  <script src="data/evidence-kings.js"></script>
+  <script src="data/evidence-prophets.js"></script>
+  <script src="data/art-kit.js"></script>
+  <script src="data/art-landmarks.js"></script>
+  <script src="data/art-beginnings.js"></script>
+  <script src="data/art-patriarchs-1.js"></script>
+  <script src="data/art-patriarchs-2.js"></script>
+  <script src="data/art-genesis-more.js"></script>
+  <script src="data/blurbs-genesis.js"></script>
+  <script src="data/art-exodus-egypt.js"></script>
+  <script src="data/art-exodus-sinai.js"></script>
+  <script src="data/art-exodus-tabernacle.js"></script>
+  <script src="data/art-leviticus.js"></script>
+  <script src="data/art-numbers-sinai.js"></script>
+  <script src="data/art-numbers-wilderness.js"></script>
+  <script src="data/art-numbers-moab.js"></script>
+  <script src="data/art-deuteronomy-speeches.js"></script>
+  <script src="data/art-deuteronomy-law.js"></script>
+  <script src="data/art-joshua-landmarks.js"></script>
+  <script src="data/art-joshua.js"></script>
+  <script src="data/blurbs-joshua.js"></script>
+  <script src="data/scene-kit.js"></script>
+  <script src="data/art-judges.js"></script>
+  <script src="data/blurbs-judges.js"></script>
+  <script src="data/art-ruth.js"></script>
+  <script src="data/art-1-samuel.js"></script>
+  <script src="data/art-2-samuel.js"></script>
+  <script src="data/blurbs-ruth-samuel.js"></script>
+  <script src="data/art-1-kings.js"></script>
+  <script src="data/art-2-kings.js"></script>
+  <script src="data/art-2-chronicles.js"></script>
+  <script src="data/blurbs-kings.js"></script>
+  <script src="data/art-prophets.js"></script>
+  <script src="data/art-exile.js"></script>
+  <script src="data/art-ezekiel-daniel.js"></script>
+  <script src="data/blurbs-prophets.js"></script>
+  <script src="data/art-return.js"></script>
+  <script src="data/art-wisdom.js"></script>
+  <script src="data/art-not-placed.js"></script>
+  <script src="data/blurbs-return.js"></script>
+  <script src="data/popouts.js"></script>
+  <script src="data/world-events.js"></script>
+  <script src="data/history.js"></script>
+  <script src="data/history-exodus.js"></script>
+  <script src="data/history-leviticus-numbers.js"></script>
+  <script src="data/history-deuteronomy.js"></script>
+  <script src="data/eras.js"></script>
+  <script src="data/moments.js"></script>
+  <script src="data/moments-early-world.js"></script>
+  <script src="data/moments-patriarchs-1.js"></script>
+  <script src="data/moments-patriarchs-2.js"></script>
+  <script src="data/moments-genesis-gaps.js"></script>
+  <script src="data/moments-genesis-more.js"></script>
+  <script src="data/moments-exodus-egypt.js"></script>
+  <script src="data/moments-exodus-sinai.js"></script>
+  <script src="data/moments-exodus-tabernacle.js"></script>
+  <script src="data/moments-leviticus.js"></script>
+  <script src="data/moments-numbers-sinai.js"></script>
+  <script src="data/moments-numbers-wilderness.js"></script>
+  <script src="data/moments-numbers-moab.js"></script>
+  <script src="data/moments-deuteronomy-speeches.js"></script>
+  <script src="data/moments-deuteronomy-law.js"></script>
+  <script src="data/moments-deuteronomy-farewell.js"></script>
+  <script src="data/moments-joshua-1.js"></script>
+  <script src="data/moments-joshua-2.js"></script>
+  <script src="data/moments-judges-1.js"></script>
+  <script src="data/moments-judges-2.js"></script>
+  <script src="data/moments-ruth.js"></script>
+  <script src="data/moments-1-samuel-1.js"></script>
+  <script src="data/moments-1-samuel-2.js"></script>
+  <script src="data/moments-2-samuel-1.js"></script>
+  <script src="data/moments-2-samuel-2.js"></script>
+  <script src="data/moments-1-chronicles.js"></script>
+  <script src="data/moments-1-kings-1.js"></script>
+  <script src="data/moments-1-kings-2.js"></script>
+  <script src="data/moments-2-kings-1.js"></script>
+  <script src="data/moments-2-kings-2.js"></script>
+  <script src="data/moments-2-kings-3.js"></script>
+  <script src="data/moments-2-chronicles.js"></script>
+  <script src="data/moments-2-chronicles-2.js"></script>
+  <script src="data/moments-jonah-amos-hosea.js"></script>
+  <script src="data/moments-isaiah.js"></script>
+  <script src="data/moments-micah-zephaniah.js"></script>
+  <script src="data/moments-jeremiah.js"></script>
+  <script src="data/moments-daniel.js"></script>
+  <script src="data/moments-exile.js"></script>
+  <script src="data/moments-ezekiel.js"></script>
+  <script src="data/moments-ezra-esther.js"></script>
+  <script src="data/moments-haggai-zechariah.js"></script>
+  <script src="data/moments-nehemiah-malachi.js"></script>
+  <script src="data/moments-job-joel-obadiah.js"></script>
+  <script src="data/moments-nahum-habakkuk-psalms.js"></script>
+  <script src="data/moments-proverbs-song.js"></script>
+  <script src="data/moments-closings.js"></script>
+  <script src="js/people.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/history-icons.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/popout.js"></script>
+  <script src="js/miracles-joshua.js"></script>
+  <script src="js/miracle-kit.js"></script>
+  <script src="js/miracles-judges.js"></script>
+  <script src="js/miracles-samuel.js"></script>
+  <script src="js/miracles-1-kings.js"></script>
+  <script src="js/miracles-2-kings.js"></script>
+  <script src="js/miracles-hezekiah.js"></script>
+  <script src="js/miracles-prophets.js"></script>
+  <script src="js/miracles-exile.js"></script>
+  <script src="js/miracles.js"></script>
+  <script src="data/books.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="data/book-overviews.js"></script>
+  <script src="js/bible-index.js"></script>
+  <script src="js/passages.js"></script>
+  <script src="js/ot-model.js"></script>
+  <script src="js/ot-render.js"></script>
+  <script src="js/ot-detail.js"></script>
+  <script src="js/ot-view.js"></script>
+  <script src="js/atmosphere.js"></script>
+  <script src="js/line-paint.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

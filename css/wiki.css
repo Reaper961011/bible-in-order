@@ -1,0 +1,160 @@
+/* ---------- an event card: title, quote, then the reading ---------- */
+
+.detail {
+  position: relative; background: var(--card); border: 1px solid var(--hair); border-radius: var(--radius);
+  box-shadow: 0 1px 0 rgba(28, 31, 38, 0.03), 0 18px 40px -18px rgba(28, 31, 38, 0.2);
+}
+.detail::before { content: ''; position: absolute; left: -1px; top: -1px; height: 4px; width: 96px; background: var(--book); }
+.scene { padding: clamp(24px, 3.6vw, 40px) clamp(20px, 3.6vw, 44px) 4px; }
+.eyebrow {
+  margin: 0 0 0.6rem; font: 600 0.72rem var(--font-ui);
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--book);
+}
+.scene h2 { margin: 0 0 0.35em; font: 500 var(--text-scene) / 1.04 var(--font-display); letter-spacing: -0.02em; }
+.scene .quote {
+  margin: 0.8rem 0 0.9rem; max-width: 30ch; padding-left: 22px; border-left: 1.5px solid var(--book);
+  font-size: clamp(1.35rem, 1.1rem + 1.2vw, 1.75rem); font-style: italic; line-height: 1.35; color: var(--book-deep);
+}
+.bibledate { margin: 0 0 0.6rem; color: var(--dim); font-size: 1rem; }
+.scene p { margin-top: 0; }
+
+.approx { color: var(--dim); font-style: italic; }
+p.approx { margin: 0.4rem 0 0.8rem; padding-left: 12px; border-left: 2px dotted var(--faint); font-size: 0.98rem; max-width: 52ch; }
+p.approx .label { color: var(--book-deep); font-style: normal; font-family: var(--font-ui); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; }
+body[data-dating='biblical'] .approx { display: none; }
+
+/* a Bible reference opens the reader panel; the small ESV link beside it goes to esv.org */
+.read {
+  font: 600 0.74rem var(--font-ui); letter-spacing: 0.08em; color: var(--book-deep);
+  text-decoration: none; border-bottom: 1px solid currentColor; white-space: nowrap;
+}
+.read:hover { color: var(--book); }
+.esv {
+  font: 500 0.7rem var(--font-ui); letter-spacing: 0.06em; color: var(--dim);
+  text-decoration: none; border-bottom: 1px dotted currentColor; white-space: nowrap;
+}
+.esv:hover { color: var(--book-deep); }
+
+/* Connect tab: a ruled list, reference on the left and the sentence about it on the right. Not pills: these are sentences. */
+.connect-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hair); }
+.connect-list li {
+  display: grid; grid-template-columns: minmax(8.5rem, 11rem) 1fr; column-gap: 1.5rem; row-gap: 0.3rem;
+  margin: 0; padding: 0.95rem 0; border-bottom: 1px solid var(--hair);
+}
+.connect-ref { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.6rem; align-content: start; }
+.connect-ref .read { font-size: 0.8rem; }
+.connect-why { font: var(--text-small) / 1.6 var(--font-body); font-size: 1.02rem; color: var(--dim); max-width: 60ch; }
+@media (max-width: 560px) {
+  .connect-list li { grid-template-columns: 1fr; }
+}
+
+/* the reader panel: one passage of the World English Bible */
+.passage { margin: 1.1rem 0 0; font: var(--text-body) / 1.75 var(--font-body); color: var(--ink); }
+/* One verse per block, its number hanging in the left margin so the text stays in a clean column. */
+.passage .verse { position: relative; margin: 0 0 0.6rem; padding-left: 2rem; }
+.passage .verse:last-child { margin-bottom: 0; }
+.vnum { margin-right: 3px; font: 600 0.62rem var(--font-ui); color: var(--book-deep); vertical-align: super; }
+.passage .vnum { position: absolute; left: 0; top: 0.5em; width: 1.6rem; margin: 0; text-align: right; vertical-align: baseline; line-height: 1; }
+.reader-foot { margin-top: 1.6rem; padding-top: 0.9rem; border-top: 1px solid var(--hair); }
+
+/* the Evidence lens: argument, evidence, caveat, why it matters */
+.evidence { margin: 0; padding: 0; list-style: none; }
+.evi { margin: 0 0 1.8rem; padding: 0 0 1.5rem; border-bottom: 1px solid var(--hair); }
+.evi:last-child { border-bottom: 0; }
+.evi-title { margin: 0 0 0.35rem; font: 500 1.3rem / 1.25 var(--font-display); letter-spacing: -0.01em; }
+.evi-body { margin: 0.7rem 0 0; display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0.7rem 1.1rem; }
+.evi-body dt { padding-top: 0.2rem; font: 600 0.68rem var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase; color: var(--book-deep); }
+.evi-body dd { margin: 0; }
+.evi-body .evi-caveat { color: var(--ink); }
+.evi-body .evi-caveat + dd { padding-left: 0.9rem; border-left: 3px solid var(--book); background: var(--book-tint); padding-top: 0.45rem; padding-bottom: 0.45rem; }
+.evi-body .evi-matters { color: var(--book-deep); }
+.evi-links { margin: 0.9rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 500 0.8rem var(--font-ui); color: var(--dim); }
+.evi-link {
+  font: 500 0.8rem/1 var(--font-ui); color: var(--book-deep); background: transparent; border: 1px solid var(--hair);
+  border-radius: 999px; padding: 8px 14px; cursor: pointer;
+}
+.evi-link:hover { border-color: var(--book); background: var(--book-tint); }
+@media (max-width: 600px) { .evi-body { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; } .evi-body dd { margin-bottom: 0.7rem; } }
+.term { color: var(--book-deep); text-decoration: none; border-bottom: 1px dotted var(--book); }
+.term:hover { color: var(--book); border-bottom-style: solid; }
+
+.wiki { padding: 14px clamp(20px, 3.6vw, 44px) clamp(20px, 3vw, 32px); }
+/* "Since the last moment": what Genesis tells between the previous card and this one, so the line reads as one story. */
+.bridge { margin: 0 0 1.3rem; padding: 0.7rem 0 0.7rem 0.95rem; max-width: 62ch; border-left: 3px solid var(--book); color: var(--dim); font-size: 0.96em; line-height: 1.55; }
+.bridge strong { font-weight: 600; }
+.summary { margin: 0 0 1.4rem; font-size: 1.08em; max-width: 62ch; }
+.summary.more { margin-top: -0.55rem; } /* later paragraphs sit close under the first: the summary reads as one telling, in short pieces */
+.summary:not(.more)::first-letter {
+  float: left; margin: 0.06em 0.1em 0 0; font: 500 3.6em / 0.8 var(--font-display); color: var(--book);
+}
+
+/* the three lenses */
+.lens-tabs { display: flex; gap: 26px; border-bottom: 1px solid var(--hair); margin-bottom: 1.2rem; }
+.lens-tabs button {
+  font: 600 0.72rem var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--faint); background: none; border: 0; border-bottom: 2px solid transparent;
+  padding: 14px 0; margin-bottom: -1px; cursor: pointer; transition: color 0.2s, border-color 0.2s;
+}
+.lens-tabs button:hover { color: var(--ink); }
+.lens-tabs button[aria-selected='true'] { color: var(--ink); border-bottom-color: var(--book); }
+
+.lens { max-width: 62ch; }
+.lens h4 {
+  margin: 1.4rem 0 0.5rem; font: 600 0.72rem var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint);
+}
+.lens h4:first-child { margin-top: 0; }
+.lens ul { margin: 0; padding-left: 1.15rem; }
+.lens li { margin-bottom: 0.55rem; }
+.lens dfn { font-style: normal; font-weight: 600; color: var(--book-deep); }
+.note { margin: 0 0 0.6rem; color: var(--dim); font-size: 0.96rem; font-style: italic; }
+
+.view { margin: 0.9rem 0; padding: 0.15rem 0 0.15rem 14px; border-left: 2px solid var(--book); }
+.view h5 { margin: 0 0 0.15rem; font: 600 0.8rem var(--font-ui); letter-spacing: 0.06em; color: var(--book-deep); }
+.view p { margin: 0; }
+
+.ctx { list-style: none; margin-left: -1.15rem; padding: 0.7rem 0.9rem; background: var(--book-tint); border-radius: 2px; border-left: 3px solid var(--book); }
+.ctx-world { background: #efece4; border-left-color: var(--faint); }
+.tag { display: block; margin-bottom: 0.2rem; font: 600 0.68rem var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--book-deep); }
+.ctx-world .tag { color: var(--dim); }
+
+.steps { margin: 0; padding: 16px clamp(20px, 3.6vw, 44px); border-top: 1px solid var(--hair); }
+
+/* ---------- entry panel (people, places, words) ---------- */
+.scrim { position: fixed; inset: 0; z-index: 40; background: rgba(28, 31, 38, 0.35); }
+.panel {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 50; width: min(500px, 100vw); overflow: auto;
+  background: var(--card); border-left: 1px solid var(--ink); box-shadow: -24px 0 60px rgba(28, 31, 38, 0.18);
+  animation: slide-in 0.25s ease;
+}
+@keyframes slide-in { from { transform: translateX(34px); opacity: 0; } }
+.panel-inner { padding: 60px 30px 44px; }
+.panel-close {
+  position: absolute; top: 14px; right: 16px; width: 40px; height: 40px; border-radius: 50%;
+  font-size: 1.5rem; line-height: 1; color: var(--ink); background: transparent;
+  border: 1px solid var(--hair); cursor: pointer;
+}
+.panel-close:hover { border-color: var(--book); color: var(--book-deep); }
+.entry h2 { margin: 0 0 0.6rem; font: 500 clamp(1.7rem, 1.2rem + 1.4vw, 2.3rem) / 1.1 var(--font-display); letter-spacing: -0.01em; }
+.entry h3 { margin: 1.6rem 0 0.5rem; font: 600 0.72rem var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
+.entry ul { margin: 0; padding-left: 1.1rem; }
+.entry li { margin-bottom: 0.4rem; }
+
+/* ---------- search overlay ---------- */
+.search { position: fixed; inset: 0; z-index: 60; display: flex; justify-content: center; align-items: flex-start; padding: 12vh 16px 0; background: rgba(28, 31, 38, 0.4); backdrop-filter: blur(3px); }
+.search-box { width: min(640px, 100%); background: var(--card); border: 1px solid var(--ink); border-radius: var(--radius); box-shadow: 0 30px 80px rgba(28, 31, 38, 0.3); overflow: hidden; }
+.search-box input {
+  width: 100%; padding: 18px 20px; font: 1.25rem var(--font-body); color: var(--ink);
+  background: transparent; border: 0; border-bottom: 1px solid var(--hair); outline: none;
+}
+.search-box input::placeholder { color: var(--faint); }
+#search-results { list-style: none; margin: 0; padding: 6px; max-height: 52vh; overflow: auto; }
+#search-results li { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; padding: 10px 12px; border-radius: 2px; cursor: pointer; }
+#search-results li[aria-selected='true'], #search-results li:hover { background: var(--book-tint); }
+#search-results .kind { grid-row: 1 / span 2; align-self: start; margin-top: 4px; font: 600 0.62rem var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase; color: var(--book-deep); min-width: 4.4em; }
+#search-results strong { font-weight: 600; }
+#search-results small { color: var(--dim); font-size: 0.95rem; line-height: 1.35; }
+#search-results .empty { display: block; color: var(--dim); cursor: default; }
+
+@media (max-width: 600px) {
+  .lens-tabs { gap: 14px; }
+}
