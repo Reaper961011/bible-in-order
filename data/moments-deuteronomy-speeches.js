@@ -204,7 +204,7 @@
         ],
         views: [
           { name: 'Not because of Israel’s merit', summary: 'Moses says the nations lose the land because of their wickedness and Israel receives it because of the LORD’s oath to their ancestors (9:4-6). Jewish and Christian readers alike have taken this as a warning against pride. How the other nations are to be judged is the question raised again on the moment about the nations of the land.' },
-          { name: 'Bread and the word in the Gospels', summary: 'Christian readers know 8:3 from the Gospels, where Jesus answers the tempter with “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of the mouth of God’” (Matthew 4:4). In that reading, Jesus stands in the place Israel stood in the wilderness and does not fail. Jewish readers read the same verse as a teaching that Israel’s life depends on God’s word, and do not take it as pointing to Jesus.' }
+          { name: 'Bread and the word in the Gospels', summary: 'Christian readers know 8:3 from the Gospels, where Jesus answers the tempter with “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth.’” (Matthew 4:4). In that reading, Jesus stands in the place Israel stood in the wilderness and does not fail. Jewish readers read the same verse as a teaching that Israel’s life depends on God’s word, and do not take it as pointing to Jesus.' }
         ]
       },
       connect: [

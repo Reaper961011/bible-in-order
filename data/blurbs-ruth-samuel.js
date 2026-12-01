@@ -16,7 +16,7 @@
     ['saul-rejected', 'Saul will not wait, and will not wholly obey. Samuel tells him that to obey is better than sacrifice, and that the kingdom has been torn from him.'],
     ['david-anointed', 'Seven sons of Jesse pass before Samuel, and none is chosen. The youngest is called in from the sheep. Man looks at the outward appearance, but the LORD at the heart.'],
     ['david-and-goliath', 'For forty days no one dares to face Goliath. A shepherd with a sling and five smooth stones comes against him in the name of the LORD of Armies.'],
-    ['jonathans-covenant', 'Jonathan loves David as his own soul and gives him his robe and bow. Saul is jealous and throws his spear. Three arrows in a field tell David that he must go.'],
+    ['jonathans-covenant', 'Jonathan loves David as his own soul and gives him his robe and bow. Saul is jealous and throws his spear. An arrow shot in a field tells David that he must go.'],
     ['david-in-the-wilderness', 'David flees with holy bread and Goliath’s sword. The distressed gather to him in a cave, the priests of Nob die for helping him, and Saul hunts him through the hills.'],
     ['saul-spared', 'Twice Saul is in David’s power, in a cave and in a sleeping camp, and twice David lets him live. Between the two, Abigail keeps him from shedding blood.'],
     ['endor-and-ziklag', 'Saul, with no answer from God, goes by night to a woman at Endor. David finds Ziklag burned, strengthens himself in the LORD his God, and recovers all.'],

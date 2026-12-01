@@ -1,6 +1,6 @@
 (function () {
   // Content notes:
-  //  - `quote` is a short ESV phrase only; the full passage lives on esv.org (linked from `ref`).
+  //  - `quote` is a short WEB phrase only; the full passage lives on esv.org (linked from `ref`).
   //  - `bibleDate` uses the text's own wording. `approxDate` is always labelled approximate.
   //  - `context` items are outside-the-text material, each tagged kind + confidence.
   const moments = [
@@ -24,7 +24,7 @@
         keywords: [
           { term: 'In the beginning', meaning: 'The Hebrew word bereshit opens the account of creation. John 1:1 echoes it with the words “In the beginning.”' },
           { term: 'created', entryId: 'bara', meaning: 'In the Hebrew Bible, God alone is the subject of bara when it means “create.”' },
-          { term: 'without form and void', entryId: 'tohu-bohu', meaning: 'The Hebrew phrase tohu wabohu describes the earth as formless and empty. Jeremiah 4:23 uses the same phrase for a land laid waste.' },
+          { term: 'formless and empty', entryId: 'tohu-bohu', meaning: 'The Hebrew phrase tohu wabohu describes the earth as formless and empty. Jeremiah 4:23 uses the same phrase for a land laid waste.' },
           { term: 'the deep', entryId: 'the-deep', meaning: 'Hebrew tehom: the dark primeval waters, untamed but under God’s hand.' },
           { term: 'hovering', entryId: 'spirit-of-god', meaning: 'The verb rachaph, used of an eagle fluttering over its young in Deuteronomy 32:11.' }
         ],
@@ -58,15 +58,15 @@
       title: 'Day 1: Light',
       ref: 'Genesis 1:3-5',
       quote: 'Let there be light',
-      bibleDate: 'And there was evening and there was morning, the first day',
+      bibleDate: 'There was evening and there was morning, the first day',
       approxDate: null,
       mood: { skyTop: '#0a0820', skyBottom: '#1d1a3d', hill: '#08090f', stars: 1, sun: false },
       summary: 'God says, “Let there be light,” and light appears. God sees that the light is good and separates it from the darkness. God calls the light day and the darkness night. Evening comes, then morning, the first day.',
       understand: {
         keywords: [
           { term: 'Let there be light', entryId: 'light', meaning: 'The first spoken command. Light is the first thing named good.' },
-          { term: 'called', meaning: 'In Genesis 1 God names Day and Night, Heaven, Earth and Seas, showing his authority over what he has made.' },
-          { term: 'evening and morning', entryId: 'evening-morning', meaning: 'The refrain that closes each of the first six days.' },
+          { term: 'called', meaning: 'In Genesis 1 God names day and night, sky, earth and seas, showing his authority over what he has made.' },
+          { term: 'There was evening and there was morning', entryId: 'evening-morning', meaning: 'The refrain that closes each of the first six days.' },
           { term: 'day', entryId: 'day-yom', meaning: 'The Hebrew word yom can refer to daylight or to a day. Both uses appear here. Readers differ on how long the six creation days are meant to be.' }
         ],
         views: [
@@ -83,7 +83,7 @@
         { ref: 'Revelation 22:5', why: 'In the new creation the Lord God himself is the light.' }
       ],
       context: [
-        { kind: 'ane', confidence: 'medium', text: 'In later Israelite practice the day began at sundown (Leviticus 23:32), which fits the order “evening and morning” here.' },
+        { kind: 'ane', confidence: 'medium', text: 'In later Israelite practice the day began at sundown (Leviticus 23:32), which fits the order here, evening and then morning.' },
         { kind: 'ane', confidence: 'medium', text: 'In Egyptian and Mesopotamian religion light was closely tied to sun gods (Re, Shamash). Genesis has light before the sun and separates it from any god.' }
       ],
       entryIds: ['word-of-god', 'light', 'evening-morning', 'day-yom'],
@@ -97,15 +97,15 @@
       title: 'Day 2: The Expanse',
       ref: 'Genesis 1:6-8',
       quote: 'Let there be an expanse in the middle of the waters',
-      bibleDate: 'And there was evening and there was morning, the second day',
+      bibleDate: 'There was evening and there was morning, the second day',
       approxDate: null,
       mood: { skyTop: '#101d3c', skyBottom: '#24406b', hill: '#0a0d18', stars: 0.8, sun: false },
       summary: 'God calls for an expanse to divide the waters. God makes it, separating the waters below it from the waters above, and calls the expanse sky. Evening comes, then morning, the second day.',
       understand: {
         keywords: [
           { term: 'expanse', entryId: 'expanse', meaning: 'Hebrew raqia: something spread or beaten out. Older translations say “firmament.”' },
-          { term: 'the waters above', entryId: 'waters-above', meaning: 'Waters separated from the waters below. What they are is discussed below.' },
-          { term: 'Heaven', meaning: 'Hebrew shamayim: sky and heavens. God names the expanse, as he named Day and Night.' }
+          { term: 'the waters which were above the expanse', entryId: 'waters-above', meaning: 'Waters separated from the waters below. What they are is discussed below.' },
+          { term: 'sky', meaning: 'Hebrew shamayim: sky and heavens. God names the expanse, as he named day and night.' }
         ],
         views: [
           { name: 'Ancient cosmology', summary: 'The expanse is the ancient picture of a vault holding back waters above, a view shared by Israel’s neighbors. Scripture speaks in the language of its day without teaching that cosmology as science.' },
@@ -113,7 +113,7 @@
         ]
       },
       connect: [
-        { ref: 'Psalm 148:4', why: 'The “waters above the heavens” are called to praise the LORD.' },
+        { ref: 'Psalm 148:4', why: 'The “waters that are above the heavens” are called to praise the LORD.' },
         { ref: 'Isaiah 40:22', why: 'God stretches out the heavens like a curtain.' },
         { ref: 'Job 37:18', why: 'God’s spreading out of the skies is used to humble Job.' },
         { ref: 'Genesis 7:11', why: 'In the flood, the sky’s windows open and the waters of the deep burst out. Readers often connect this with the waters above and below the sky on Day 2.' }
@@ -133,15 +133,15 @@
       title: 'Day 3: Land and Plants',
       ref: 'Genesis 1:9-13',
       quote: 'Let the earth yield grass',
-      bibleDate: 'And there was evening and there was morning, the third day',
+      bibleDate: 'There was evening and there was morning, the third day',
       approxDate: null,
       mood: { skyTop: '#142b25', skyBottom: '#2c5a47', hill: '#0b1510', stars: 0.5, sun: false },
       summary: 'God tells the waters beneath the sky to gather in one place so dry land can appear. God names the dry land earth and the gathered waters seas, and sees that it is good. Then God tells the earth to grow grass, plants that produce seed, and fruit trees with seeds in their fruit. The earth produces them, and God sees that this too is good. Evening comes, then morning, the third day.',
       understand: {
         keywords: [
           { term: 'dry land', meaning: 'The land appears as the waters are gathered. God shapes the home that life will fill.' },
-          { term: 'sprout', meaning: 'The earth is commanded to produce, with God as the source, so plants are God’s gift, not a god’s domain.' },
-          { term: 'according to its kind', entryId: 'kinds', meaning: 'A phrase repeated for plants, sea creatures, birds and land animals.' }
+          { term: 'yield', meaning: 'The earth is commanded to produce, with God as the source, so plants are God’s gift, not a god’s domain.' },
+          { term: 'after their kind', entryId: 'kinds', meaning: 'A phrase repeated for plants, sea creatures, birds and land animals.' }
         ],
         views: [
           { name: 'Plants before the sun (24-hour days)', summary: 'Literal-day readers say God supplied light on Day 1, so plants could live for one day before the sun, moon and stars appear on Day 4.' },
@@ -150,7 +150,7 @@
       },
       connect: [
         { ref: 'Psalm 104:5-9', why: 'The waters flee at God’s rebuke and are given boundaries, echoing Day 3.' },
-        { ref: 'Job 38:8-11', why: 'God shut in the sea with doors and said, “Thus far shall you come.”' },
+        { ref: 'Job 38:8-11', why: 'God shut in the sea with doors and said, “You may come here, but no further.”' },
         { ref: 'Psalm 104:14', why: 'God makes grass grow for livestock and plants for people to cultivate.' }
       ],
       context: [
@@ -167,15 +167,15 @@
       title: 'Day 4: Sun, Moon and Stars',
       ref: 'Genesis 1:14-19',
       quote: 'Let there be lights in the expanse of the sky',
-      bibleDate: 'And there was evening and there was morning, the fourth day',
+      bibleDate: 'There was evening and there was morning, the fourth day',
       approxDate: null,
       mood: { skyTop: '#2a1c12', skyBottom: '#6b4a2c', hill: '#120d08', stars: 0.3, sun: true },
       summary: 'God calls for lights in the sky to separate day from night, mark seasons, days and years, and light the earth. God makes two great lights, the greater to rule the day and the lesser to rule the night, and also makes the stars. God sets them in the sky to light the earth and divide light from darkness. God sees that it is good. Evening comes, then morning, the fourth day.',
       understand: {
         keywords: [
           { term: 'lights', entryId: 'lights', meaning: 'The Hebrew word for luminaries, lamps set in the expanse.' },
-          { term: 'signs and seasons', meaning: 'Hebrew moedim, “appointed times,” the same word used for Israel’s festivals.' },
-          { term: 'and the stars', meaning: 'Added in a single clause in verse 16. The vast number of stars is not made a theme.' }
+          { term: 'seasons', meaning: 'Hebrew moedim, “appointed times,” the same word used for Israel’s festivals.' },
+          { term: 'He also made the stars', meaning: 'Added in a single clause in verse 16. The vast number of stars is not made a theme.' }
         ],
         views: [
           { name: 'Made on Day 4', summary: 'The sun, moon and stars were made on this day, consistent with 24-hour days. The light of Day 1 comes from a source other than the sun.' },
@@ -203,13 +203,13 @@
       title: 'Day 5: Sea and Sky Life',
       ref: 'Genesis 1:20-23',
       quote: 'Let the waters abound with living creatures',
-      bibleDate: 'And there was evening and there was morning, the fifth day',
+      bibleDate: 'There was evening and there was morning, the fifth day',
       approxDate: null,
       mood: { skyTop: '#0c2c36', skyBottom: '#1f5a6b', hill: '#07161b', stars: 0.3, sun: true },
-      summary: 'God tells the waters to teem with living creatures and calls for birds to fly above the earth. God creates the large sea creatures, the other creatures that fill the waters, and the birds, each according to its kind. God sees that they are good and blesses them, telling the sea creatures to fill the seas and the birds to multiply on the earth. Evening comes, then morning, the fifth day.',
+      summary: 'God tells the waters to teem with living creatures and calls for birds to fly above the earth. God creates the large sea creatures, the other creatures that fill the waters, and the birds, each after its kind. God sees that they are good and blesses them, telling the sea creatures to fill the seas and the birds to multiply on the earth. Evening comes, then morning, the fifth day.',
       understand: {
         keywords: [
-          { term: 'great sea creatures', entryId: 'sea-creatures', meaning: 'Hebrew tanninim: sea monsters or dragons, here simply creatures of God.' },
+          { term: 'large sea creatures', entryId: 'sea-creatures', meaning: 'Hebrew tanninim: sea monsters or dragons, here simply creatures of God.' },
           { term: 'swarm', meaning: 'In 1:20 the Hebrew verb sharats means “to swarm,” and the related noun sherets means “swarming things.” The verse pictures the waters teeming with life.' },
           { term: 'blessed', entryId: 'blessing', meaning: 'God’s first blessing in Scripture is given to animals, not people.' }
         ],
@@ -234,7 +234,7 @@
       title: 'Day 6: Land Life and Humankind',
       ref: 'Genesis 1:24-31',
       quote: 'Let’s make man in our image, after our likeness',
-      bibleDate: 'And there was evening and there was morning, the sixth day',
+      bibleDate: 'There was evening and there was morning, the sixth day',
       approxDate: null,
       mood: { skyTop: '#2a190f', skyBottom: '#5a3a2a', hill: '#0f0907', stars: 0.2, sun: true },
       summary: 'God makes livestock, wild animals and creatures that move along the ground, and sees that they are good. Then God says, “Let’s make man in our image,” and declares that human beings will rule over the other creatures. God creates them male and female, blesses them and tells them to have children, fill the earth and rule over the animals. God gives seed-bearing plants and fruit to the people for food and green plants to the animals. God sees that everything he has made is very good. Evening comes, then morning, the sixth day.',
@@ -271,13 +271,13 @@
       title: 'Day 7: Rest',
       ref: 'Genesis 2:1-3',
       quote: 'blessed the seventh day, and made it holy',
-      bibleDate: 'The seventh day (no “evening and morning” is recorded)',
+      bibleDate: 'The seventh day (no evening and morning are recorded)',
       approxDate: null,
       mood: { skyTop: '#4a3612', skyBottom: '#8a6a2a', hill: '#150f06', stars: 0.15, sun: true },
       summary: 'The heavens and the earth and everything in them are complete. On the seventh day God finishes his work and rests. God blesses the seventh day and makes it holy because he rested from his work of creation on that day.',
       understand: {
         keywords: [
-          { term: 'finished', meaning: 'The heavens and the earth and “all the host of them” are complete. “Host” covers everything that fills them.' },
+          { term: 'finished', meaning: 'The heavens, the earth and “all their vast array” are complete. The Hebrew word, tsaba, is often translated “host” and covers everything that fills them.' },
           { term: 'rested', entryId: 'sabbath', meaning: 'Hebrew shabat: to cease. The word Sabbath comes from it.' },
           { term: 'holy', meaning: 'Hebrew qadash: set apart. This is its first use in Scripture.' }
         ],
@@ -307,13 +307,13 @@
       title: 'The Man Formed from the Ground',
       ref: 'Genesis 2:4-7',
       quote: 'formed man from the dust of the ground',
-      bibleDate: 'In the day that the LORD God made the earth and the heavens',
+      bibleDate: 'When the LORD God made the earth and the heavens',
       approxDate: null,
       mood: { skyTop: '#2d1f10', skyBottom: '#7a5226', hill: '#140d07', stars: 0.1, sun: true },
       summary: 'The account describes the earth when the LORD God made it. No plants of the field have sprung up because the LORD God has sent no rain, and there is no one to work the ground. A mist rises from the earth and waters the ground. The LORD God forms the man from dust and breathes the breath of life into his nostrils. The man becomes a living being.',
       understand: {
         keywords: [
-          { term: 'the LORD God', entryId: 'lord-god', meaning: 'God’s personal name (YHWH, in small capitals in the ESV) joined with Elohim, first used here.' },
+          { term: 'Yahweh God', entryId: 'lord-god', meaning: 'God’s personal name (YHWH) joined with Elohim, first used here. Many English Bibles print it as “the LORD God.”' },
           { term: 'formed', meaning: 'Hebrew yatsar: to shape, the verb of a potter.' },
           { term: 'the man … the ground', entryId: 'adam', meaning: 'A wordplay in Hebrew: adam (man) is formed from adamah (ground).' },
           { term: 'breath of life', entryId: 'breath-of-life', meaning: 'God’s own breath gives life; animals also have the breath of life, so the “image” is what sets humans apart.' }
@@ -350,7 +350,7 @@
       understand: {
         keywords: [
           { term: 'Eden', entryId: 'eden', meaning: 'The region in the east where the garden was planted. The name is often linked to “delight,” though the word’s origin is debated.' },
-          { term: 'to work it and keep it', entryId: 'dominion', meaning: 'Hebrew avad and shamar (serve and guard). The same pair is used for the Levites’ duties in the tabernacle (Numbers 3:7-8), which supports the garden-as-sanctuary reading.' },
+          { term: 'to cultivate and keep it', entryId: 'dominion', meaning: 'Hebrew avad and shamar (serve and guard). The same pair is used for the Levites’ duties in the tabernacle (Numbers 3:7-8), which supports the garden-as-sanctuary reading.' },
           { term: 'the tree of life', entryId: 'tree-of-life', meaning: 'In the middle of the garden. It returns in Revelation 22.' },
           { term: 'the knowledge of good and evil', entryId: 'tree-of-knowledge', meaning: 'The one forbidden tree. What the “knowledge” is, is debated.' },
           { term: 'four rivers', entryId: 'rivers-of-eden', meaning: 'The Pishon, Gihon, Hiddekel and Euphrates. Hiddekel is another name for the Tigris. The locations of the Pishon and Gihon are uncertain.' }
@@ -391,13 +391,13 @@
         keywords: [
           { term: 'not good', entryId: 'very-good', meaning: 'The LORD God says the man should have a companion and promises to make a helper comparable to him (2:18).' },
           { term: 'name', entryId: 'naming-the-animals', meaning: 'The LORD God brings the animals to the man to see what he will call them, and the names he gives them stand (2:19).' },
-          { term: 'helper fit for him', entryId: 'helper', meaning: 'The Hebrew phrase ezer kenegdo describes a helper who corresponds to the man. The WEB says “a helper comparable to him.”' },
-          { term: 'rib', meaning: 'Hebrew tsela, which the ESV footnote also renders “side.” It is used of the sides of the tabernacle elsewhere.' },
+          { term: 'a helper comparable to him', entryId: 'helper', meaning: 'The Hebrew phrase ezer kenegdo describes a helper who corresponds to the man.' },
+          { term: 'rib', meaning: 'Hebrew tsela, which can also mean “side.” It is used of the sides of the tabernacle elsewhere.' },
           { term: 'one flesh', entryId: 'one-flesh', meaning: 'The union of marriage, quoted by Jesus and Paul.' }
         ],
         views: [
           { name: 'Distinct roles, equal worth', summary: 'The order of creation (man first, woman from man) and the word “helper” ground distinct roles for husband and wife within equal dignity and worth (compare 1 Timothy 2:13).' },
-          { name: 'Mutual partnership', summary: '“Helper” (ezer) is used of God himself, the woman is a counterpart “fit for him,” and Genesis 1:27-28 says both bear God’s image and gives both responsibility over the creatures. On this reading the passage stresses shared nature and mutual union (compare 1 Corinthians 11:11-12).' }
+          { name: 'Mutual partnership', summary: '“Helper” (ezer) is used of God himself, the woman is a counterpart “comparable to him,” and Genesis 1:27-28 says both bear God’s image and gives both responsibility over the creatures. On this reading the passage stresses shared nature and mutual union (compare 1 Corinthians 11:11-12).' }
         ]
       },
       connect: [

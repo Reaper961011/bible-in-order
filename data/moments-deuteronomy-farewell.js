@@ -68,7 +68,7 @@
       },
       connect: [
         { ref: 'Romans 10:5-13', why: 'Paul quotes 30:12-14 about the word being near, and applies it to the word of faith in Christ.' },
-        { ref: 'Joshua 24:14-24', why: 'At Shechem Joshua sets a choice before Israel, “choose this day whom you will serve,” which echoes 30:19.' },
+        { ref: 'Joshua 24:14-24', why: 'At Shechem Joshua sets a choice before Israel, “choose today whom you will serve,” which echoes 30:19.' },
         { ref: 'Jeremiah 31:31-34', why: 'A later prophet speaks of a new covenant written on the heart, which readers have set beside 30:6.' }
       ],
       context: [],
@@ -104,7 +104,7 @@
       connect: [
         { ref: 'Joshua 1:1-9', why: 'The LORD tells Joshua after Moses’ death, “Be strong and courageous,” in words that echo 31:6-8.' },
         { ref: 'Genesis 49:1-28', why: 'The blessing of Jacob on his twelve sons, which readers compare with Moses’ blessing of the tribes.' },
-        { ref: 'Romans 12:19', why: 'Paul quotes the line “vengeance is mine, I will repay,” from the Song of Moses.' }
+        { ref: 'Romans 12:19', why: 'Paul quotes the line “Vengeance belongs to me; I will repay,” from the Song of Moses.' }
       ],
       context: [
         { kind: 'ane', confidence: 'medium', text: 'The Dead Sea Scroll 4QDeut-j reads “sons of God” in Deuteronomy 32:8, where the Hebrew text behind the WEB reads “children of Israel.” Greek Septuagint manuscripts have “angels of God” or “sons of God.” Ronald Hendel argues that a copyist changed an older reading to avoid suggesting that other gods exist. Others defend “children of Israel” as the older reading. The surviving manuscripts show that the verse circulated in more than one form. This account comes from reference summaries.' },

@@ -31,7 +31,7 @@
     {
       id: 'seth',
       name: 'Seth',
-      nameMeaning: 'Eve says God has given her another offspring in place of Abel (Genesis 4:25); the Hebrew verb shat means “to set” or “appoint,” and the ESV reads “appointed.”',
+      nameMeaning: 'Eve says God has given her another offspring in place of Abel (Genesis 4:25); the Hebrew verb shat means “to set” or “appoint”; the WEB reads “given.”',
       era: 'early-world',
       lifespan: '912 years (Genesis 5:8)',
       role: 'Adam and Eve’s third son, born after Abel’s death; Noah descends from him.',
@@ -158,7 +158,7 @@
     {
       id: 'joseph',
       name: 'Joseph',
-      nameMeaning: 'Hebrew Yosef means “may he add.” Rachel gives the name when he is born, saying, “May the LORD add another son to me” (Genesis 30:24); it also sounds like the verb for “take away,” as in “God has taken away my reproach” (30:23).',
+      nameMeaning: 'Hebrew Yosef means “may he add.” Rachel gives the name when he is born, saying, “May Yahweh add another son to me” (Genesis 30:24); it also sounds like the verb for “take away,” as in “God has taken away my reproach” (30:23).',
       era: 'patriarchs',
       lifespan: '110 years (Genesis 50:26)',
       role: 'Jacob’s favored son, sold into slavery in Egypt and raised up to rule it under Pharaoh and to save his family.',

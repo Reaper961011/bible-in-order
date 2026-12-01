@@ -7,7 +7,7 @@
     {
       id: 'god',
       name: 'God',
-      nameMeaning: 'Genesis 1 uses Elohim, the general Hebrew word for God (plural in form, singular in its verbs). From 2:4 the text joins it with YHWH, God’s personal name, printed LORD in small capitals in the ESV; Exodus 3:14-15 links the name with “I AM WHO I AM.”',
+      nameMeaning: 'Genesis 1 uses Elohim, the general Hebrew word for God (plural in form, singular in its verbs). From 2:4 the text joins it with YHWH, God’s personal name, printed LORD in many English Bibles; Exodus 3:14-15 links the name with “I AM WHO I AM.”',
       era: 'beginnings',
       role: 'The Creator: the one God who brings everything into being by his word.',
       sketch: 'God is the first and only actor in the Bible’s opening scene. God creates the heavens and the earth. The earth is dark and empty, and God’s Spirit hovers over the waters. God then speaks, separates, names, makes, blesses and rests. Genesis 1 shows God as the powerful, ordering Creator, and Genesis 2 draws close to him as the LORD God who forms the man from the dust, plants a garden, and brings the woman to him. The rest of the Bible is the story of this God and the world he made. Christians also read the Bible as revealing one God in three persons (Father, Son and Holy Spirit), while Jewish readers hold to God’s oneness (Deuteronomy 6:4); Genesis itself simply presents God as one.',
@@ -59,11 +59,11 @@
     {
       id: 'adam',
       name: 'Adam (the man)',
-      nameMeaning: 'In Hebrew adam means “man” or “humankind,” and it sounds like adamah, “ground,” the material he is formed from (Genesis 2:7). The ESV says “the man” through most of Genesis 2 and first uses “Adam” as a name in 2:20.',
+      nameMeaning: 'In Hebrew adam means “man” or “humankind,” and it sounds like adamah, “ground,” the material he is formed from (Genesis 2:7). The World English Bible says “the man” through Genesis 2 and first uses “Adam” as a name in 3:17.',
       era: 'beginnings',
       lifespan: '930 years (Genesis 5:5)',
       role: 'The first man, formed from the ground and set in the garden of Eden.',
-      sketch: 'Adam is the first human being the Bible names. God forms him from the dust of the ground, breathes the breath of life into his nostrils, and he becomes a living creature (Genesis 2:7). God places him in the garden of Eden to work it and keep it, gives him the one prohibition about the tree of the knowledge of good and evil, and brings him the animals to name. When no suitable helper is found among the animals, God makes the woman and brings her to Adam. After Adam and the woman eat the forbidden fruit, God sends Adam out of the garden to keep him from eating from the tree of life and living forever (Genesis 3:6, 3:22-24). Genesis 5:3-5 says Adam was 130 when his son Seth was born and that he lived 930 years in all. Paul sets Adam beside Christ as the head of humanity in Romans 5:12-21 and 1 Corinthians 15:45. Genesis 1:26-27 describes the making of humankind, “male and female,” without using their names; the personal names come in Genesis 2–3, which is why he also appears as a key figure of Day 6.',
+      sketch: 'Adam is the first human being the Bible names. God forms him from the dust of the ground, breathes the breath of life into his nostrils, and he becomes a living soul (Genesis 2:7). God places him in the garden of Eden to cultivate and keep it, gives him the one prohibition about the tree of the knowledge of good and evil, and brings him the animals to name. When no suitable helper is found among the animals, God makes the woman and brings her to Adam. After Adam and the woman eat the forbidden fruit, God sends Adam out of the garden to keep him from eating from the tree of life and living forever (Genesis 3:6, 3:22-24). Genesis 5:3-5 says Adam was 130 when his son Seth was born and that he lived 930 years in all. Paul sets Adam beside Christ as the head of humanity in Romans 5:12-21 and 1 Corinthians 15:45. Genesis 1:26-27 describes the making of humankind, “male and female,” without using their names; the personal names come in Genesis 2–3, which is why he also appears as a key figure of Day 6.',
       contributions: [
         'Formed from the ground and given the breath of life (Genesis 2:7)',
         'Placed in the garden to work it and keep it (Genesis 2:15)',

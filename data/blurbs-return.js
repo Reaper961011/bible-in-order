@@ -2,7 +2,7 @@
   // Hover and landmark blurbs from Ezra on; data/popouts.js joins each to its scene by moment id.
   const blurbs = [
     ['cyrus-decree', 'The LORD stirs up the spirit of Cyrus, king of Persia, and the exiles may go home to build his house. More than forty thousand set out, with the temple’s vessels.'],
-    ['foundation-laid', 'The altar is built on its old base and the foundation is laid. The young shout for joy, the old men weep, and no one can tell the two sounds apart.'],
+    ['foundation-laid', 'The altar is set on its base and the foundation is laid. Many shout for joy, the old men weep, and no one can tell the two sounds apart.'],
     ['work-stopped', 'Neighbors offer to help and are refused. Counselors are hired, letters go to the king, and the work on God’s house stops.'],
     ['consider-your-ways', 'The people live in paneled houses while the LORD’s house lies waste. Haggai tells them to consider their ways, and they go up for wood and begin.'],
     ['latter-glory', 'Who remembers the first temple? Is this one nothing beside it? Be strong, and work, says the LORD: he will fill this house with glory.'],
@@ -11,9 +11,9 @@
     ['not-by-might', 'A golden lampstand with seven lamps stands between two olive trees. The house will be finished, but not by might, nor by power.'],
     ['fasts-to-feasts', 'Must they go on fasting for the burned temple? Do justice and show kindness, is the answer; old people and children will fill the streets again.'],
     ['humble-king', 'Zion’s King comes to her, righteous and lowly, riding on a donkey. A shepherd is paid off with thirty pieces of silver.'],
-    ['fountain-opened', 'Jerusalem mourns as for an only son, and a spring is opened to wash her. The LORD will be king over all the earth.'],
+    ['fountain-opened', 'Jerusalem mourns as for an only son, and a fountain is opened to wash her. The LORD will be king over all the earth.'],
     ['temple-rebuilt', 'The governor asks who gave leave, and the decree of Cyrus is found in the archives. The second temple is finished and dedicated with joy.'],
-    ['vashti-refuses', 'After a feast of a hundred eighty days the king sends for Queen Vashti, to show her beauty. She will not come, and she is queen no longer.'],
+    ['vashti-refuses', 'On the last day of a great feast the king sends for Queen Vashti, to show her beauty. She will not come, and she is queen no longer.'],
     ['esther-made-queen', 'Esther, an orphan who hides that she is a Jew, is crowned queen of Persia. Her cousin Mordecai uncovers a plot, and it is written down.'],
     ['for-such-a-time', 'Haman has cast the lot and sealed the death of the Jews. Esther may not go to the king uncalled. She calls for a fast: she will go.'],
     ['sleepless-king', 'Haman builds a gallows for Mordecai. That night the king cannot sleep, and has the old records read to him.'],

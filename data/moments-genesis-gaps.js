@@ -157,7 +157,7 @@
         views: []
       },
       connect: [
-        { ref: 'Romans 9:6-9', why: 'Paul quotes the line “through Isaac will your offspring be called” to explain who the children of promise are.' },
+        { ref: 'Romans 9:6-9', why: 'Paul quotes the line “your offspring will be accounted as from Isaac” to explain who the children of promise are.' },
         { ref: 'Galatians 4:28-31', why: 'Paul calls his readers children of promise like Isaac and quotes Sarah’s words about sending the servant and her son away.' }
       ],
       context: [],

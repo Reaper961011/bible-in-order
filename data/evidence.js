@@ -42,7 +42,7 @@
           argument: 'Readers offer several answers. Some argue the text is making a literary point: light comes first as the first step of order. Others see a real light source before the sun, or the sun’s light finally reaching the surface through a cloudy early atmosphere.',
           evidence: 'The text separates light from darkness and names them day and night before the “lights” appear in verses 14-19. Hebrew writers often presented creation in themes, not strict timing. Some computer models suggest that haze reduced the sunlight reaching the surface during parts of Earth’s early history. The suggestion that Genesis 1 describes a clearing atmosphere is an interpretation of the passage.',
           caveat: 'No reading is free of difficulty. The “appearance from the surface” reading adds detail the text does not state, and the literary reading can sound like a way to avoid the plain order. None of them can be settled by archaeology, so this remains a matter of interpretation.',
-          matters: 'Light is the first thing God calls into being, and the Bible returns to it again and again: the pillar of fire in Exodus 13, “the Lord is my light” in Psalm 27, John 1:4-9, 2 Corinthians 4:6 and the lamp-free city of Revelation 21:23. Day one begins a story in which God brings order and light out of darkness.',
+          matters: 'Light is the first thing God calls into being, and the Bible returns to it again and again: the pillar of fire in Exodus 13, “Yahweh is my light” in Psalm 27, John 1:4-9, 2 Corinthians 4:6 and the lamp-free city of Revelation 21:23. Day one begins a story in which God brings order and light out of darkness.',
           confidence: 'medium',
           connectsTo: ['day4']
         },
@@ -50,7 +50,7 @@
           id: 'day-and-night-order',
           title: 'Why does the creation story start with light and darkness?',
           argument: 'Some scholars argue that day one gives the world its basic rhythm, so that time and order come before the details of the rest of creation. God separates, names and orders, which is the pattern for the whole week.',
-          evidence: 'Verses 3-5 use the same pattern as later days: God speaks, it happens, God sees that it is good, and “evening and morning” closes the day. Naming day and night in Hebrew thought is an act of authority, as the naming of the animals later shows in Genesis 2:19-20.',
+          evidence: 'Verses 3-5 use the same pattern as later days: God speaks, it happens, God sees that it is good, and “there was evening and there was morning” closes the day. Naming day and night in Hebrew thought is an act of authority, as the naming of the animals later shows in Genesis 2:19-20.',
           caveat: 'Readers disagree about whether this is a literal first day, a day in a literary frame, or a long period. The structure alone cannot show how long it was. It is also worth noting that similar “separating” language appears in other ancient creation texts, so the pattern is not unique to Genesis.',
           matters: 'Order that God makes and names becomes the pattern for later Bible themes: the covenant order at Sinai in Exodus 19-24, the wisdom tradition in Proverbs 8 and the new creation in Revelation 21-22. A reader who sees God as the one who brings order will notice how often the Bible calls the people to live in that order.',
           confidence: 'medium'
@@ -64,7 +64,7 @@
           id: 'raqia-expanse',
           title: 'Does the Bible teach a solid dome over the earth?',
           argument: 'Some argue the Hebrew word raqia means a spread-out expanse, like beaten metal stretched thin, and need not mean a hard dome. Others say the text assumes the ancient view and is not claiming it as science.',
-          evidence: 'The word raqia comes from a verb meaning to beat out or spread. Genesis 1:6-8 describes it holding “waters above” from “waters below”, and Genesis 7:11 speaks of “windows of heaven”. Many scholars of the ancient world note that Mesopotamian and Egyptian texts describe a sky structure that holds back water.',
+          evidence: 'The word raqia comes from a verb meaning to beat out or spread. Genesis 1:6-8 describes it holding “waters above” from “waters below”, and Genesis 7:11 speaks of “the sky’s windows”. Many scholars of the ancient world note that Mesopotamian and Egyptian texts describe a sky structure that holds back water.',
           caveat: 'Many historians of ancient thought conclude that the biblical writers shared the common picture of a firm sky. Those who read raqia as an open expanse can point to verses such as Genesis 1:20, where birds fly across it. The honest position is that the word is debated and the passage is not teaching astronomy.',
           matters: 'The passage separates waters to make room for life, which is a first step of making a habitable home. It connects to the flood in Genesis 7-8, where the boundaries are undone, to the parting of the sea in Exodus 14, and to the new creation in Revelation 21:1, where the sea is no more.',
           confidence: 'medium'
@@ -122,8 +122,8 @@
           id: 'how-old-is-the-earth',
           title: 'What do Christians believe about the age of the earth and the “days”?',
           argument: 'Christians hold several readings. Young-earth readers take the days as ordinary days a few thousand years ago. Old-earth day-age readers see long periods. Framework and analogical readers see the days as a literary frame for God’s work.',
-          evidence: 'The standard cosmological model places the age of the universe at about 13.8 billion years, using measurements including the cosmic microwave background. Radiometric dating of meteorites puts the age of the earth at about 4.5 billion years. In the text, “day” (yom) has several senses, and the first three days have no sun to mark them. The “evening and morning” refrain is used by young-earth readers as a sign of ordinary days.',
-          caveat: 'Young-earth readers must explain why many independent lines of evidence point to an old earth, and old-earth views must explain the plain sense of “evening and morning” and the order of events. Framework readings are criticised for sounding like a way to avoid the text. All sides include serious believers, and no view solves every difficulty.',
+          evidence: 'The standard cosmological model places the age of the universe at about 13.8 billion years, using measurements including the cosmic microwave background. Radiometric dating of meteorites puts the age of the earth at about 4.5 billion years. In the text, “day” (yom) has several senses, and the first three days have no sun to mark them. The evening-and-morning refrain is used by young-earth readers as a sign of ordinary days.',
+          caveat: 'Young-earth readers must explain why many independent lines of evidence point to an old earth, and old-earth views must explain the plain sense of evening and morning and the order of events. Framework readings are criticised for sounding like a way to avoid the text. All sides include serious believers, and no view solves every difficulty.',
           matters: 'How a reader handles the days does not change the main claims: God made all things, they are good, and humans are made for him. Exodus 20:11 ties the week to the Sabbath, Psalm 90:4 and 2 Peter 3:8 speak of God’s different sense of time, and the main message points forward to new creation in Revelation 21-22.',
           confidence: 'medium'
         }
@@ -192,7 +192,7 @@
         {
           id: 'sabbath-rest',
           title: 'Why is the seventh day different, and where does the Sabbath come from?',
-          argument: 'Many scholars note that day seven alone has no “evening and morning”, which some read as an open-ended rest. The Sabbath is then presented as a gift that reflects God’s own pattern.',
+          argument: 'Many scholars note that day seven alone has no evening and morning, which some read as an open-ended rest. The Sabbath is then presented as a gift that reflects God’s own pattern.',
           evidence: 'Genesis 2:1-3 blesses and sanctifies the seventh day. Exodus 20:8-11 bases the Sabbath command on it, and Hebrews 4:1-11 treats God’s rest as something people can still enter. Babylonian sources mention days of ritual importance in a lunar calendar, and some link these to Sabbath origins.',
           caveat: 'The link to Babylonian customs is debated and not proven, and the biblical Sabbath differs in being a weekly rest for everyone, including servants, and unconnected to the moon. The idea that the missing refrain means an ongoing seventh day is an interpretation, and some read it as only a literary choice.',
           matters: 'Rest is where creation is headed, not just a pause. The Sabbath is tied to the exodus in Deuteronomy 5:12-15, Jesus claims to be “Lord of the Sabbath” in Mark 2:27-28, and Hebrews 4 and Revelation 14:13 and 21-22 point to a final rest, a home where God dwells with his people.',
@@ -263,7 +263,7 @@
           argument: 'Some scholars argue that Eden is written in language that foreshadows the tabernacle and temple, which suggests it was meant as a place where God lived with humans. This is a widely discussed but interpretive reading.',
           evidence: 'The garden is entered from the east, as the tabernacle and temple are. Cherubim guard it (Genesis 3:24), and cherubim are woven into the tabernacle curtains and carved in the temple. Gold and onyx are mentioned in Genesis 2:12, and the lampstand resembles a tree. God “walks” in the garden as he later does in the tabernacle (Leviticus 26:12).',
           caveat: 'These links are echoes and not statements, and some scholars think they are coincidence or later readings. Critics say that cherubim, gold and an east-facing entrance are common in ancient settings and need not point to a temple. The idea is best treated as suggestive.',
-          matters: 'If Eden is a sanctuary, the loss in Genesis 3 is the loss of God’s presence, and the tabernacle in Exodus 25-40, the temple, and Christ in John 1:14 (“dwelt among us”) are steps toward its return. Revelation 21-22 closes the story with a city where God lives with his people and the tree of life is again available.',
+          matters: 'If Eden is a sanctuary, the loss in Genesis 3 is the loss of God’s presence, and the tabernacle in Exodus 25-40, the temple, and Christ in John 1:14 (“lived among us”) are steps toward its return. Revelation 21-22 closes the story with a city where God lives with his people and the tree of life is again available.',
           confidence: 'medium',
           connectsTo: ['day7']
         },
@@ -285,7 +285,7 @@
         {
           id: 'ezer-kenegdo',
           title: 'What does “helper” mean in Genesis 2:18?',
-          argument: 'Many scholars argue that the Hebrew ezer kenegdo (“a helper corresponding to him”) does not imply a lower rank. Ezer is often used of God as helper, so it describes strength offered to meet a need.',
+          argument: 'Many scholars argue that the Hebrew ezer kenegdo (“a helper comparable to him”) does not imply a lower rank. Ezer is often used of God as helper, so it describes strength offered to meet a need.',
           evidence: 'The word ezer appears about twenty times in the Hebrew Bible, and in most of them it refers to God, for example in Psalm 33:20 and Psalm 121:1-2. Kenegdo means roughly “like opposite him” or “corresponding to him”. In Genesis 2:20 none of the animals meets the need.',
           caveat: 'Some readers point out that the same chapter has the woman created after the man and taken from him, and later traditions used this to argue for male authority. The meaning of kenegdo is debated, and the word ezer on its own does not settle how roles should work in marriage.',
           matters: 'The first thing God calls “not good” is aloneness, and the answer is a partner who shares the task of ruling in Genesis 1:28. This helps readers interpret passages on marriage and the church, such as Proverbs 31, Ephesians 5:21-33 and Galatians 3:28, where men and women share the same standing.',

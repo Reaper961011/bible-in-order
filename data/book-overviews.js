@@ -19,7 +19,7 @@
     { name: 'Joshua', group: 'History', chapters: 24, author: 'Joshua and others', written: 'about 1350–1200 BC',
       summary: 'Israel crosses the Jordan, takes Jericho and other cities, and divides the land among the tribes.', theme: 'God keeps his promise of the land.' },
     { name: 'Judges', group: 'History', chapters: 21, author: 'Unknown (Samuel, traditionally)', written: 'about 1050–1000 BC',
-      summary: 'A repeating cycle of sin, oppression and rescue under leaders such as Deborah, Gideon and Samson.', theme: 'Israel needs a faithful king; “everyone did what was right in his own eyes”.' },
+      summary: 'A repeating cycle of sin, oppression and rescue under leaders such as Deborah, Gideon and Samson.', theme: 'Israel needs a faithful king; “Everyone did that which was right in his own eyes”.' },
     { name: 'Ruth', group: 'History', chapters: 4, author: 'Unknown', written: 'about 1000 BC',
       summary: 'A Moabite widow stays loyal to her mother-in-law Naomi and finds a new family through Boaz.', theme: 'God’s quiet faithfulness; an ancestor of David.' },
     { name: '1 Samuel', group: 'History', chapters: 31, author: 'Unknown', written: 'about 930 BC',

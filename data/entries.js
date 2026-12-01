@@ -17,7 +17,7 @@
       refs: ['Genesis 1:1', 'Genesis 2:1', 'Genesis 2:4'], seeAlso: ['bara']
     },
     {
-      id: 'tohu-bohu', type: 'term', name: 'Formless and void (tohu wabohu)',
+      id: 'tohu-bohu', type: 'term', name: 'Formless and empty (tohu wabohu)',
       summary: 'The phrase describes an earth not yet shaped (tohu) or filled (bohu). Isaiah 45:18 contrasts tohu, here a waste, with land formed to be inhabited. In Genesis 1:2 the phrase describes the earth’s condition without saying that it had been ruined. Jeremiah 4:23 reuses the phrase for a land returned to chaos. In Genesis, Days 1–3 give form and Days 4–6 fill.',
       refs: ['Genesis 1:2', 'Isaiah 45:18', 'Jeremiah 4:23'], seeAlso: ['the-deep']
     },
@@ -48,7 +48,7 @@
     },
     {
       id: 'day-yom', type: 'term', name: 'Day (yom)',
-      summary: 'Hebrew yom can mean the daylight period (1:5), an ordinary day, or a longer span: Genesis 2:4 speaks of “the day that the LORD God made the earth and the heavens” as a broad expression for the time when God made the earth and the heavens. How the six days of Genesis 1 are meant (24-hour days, long ages, a literary frame, or God’s workdays in analogy) is one of the most debated questions. See the views on Day 1.',
+      summary: 'Hebrew yom can mean the daylight period (1:5), an ordinary day, or a longer span: Genesis 2:4 speaks of “the day that Yahweh God made the earth and the heavens” as a broad expression for the time when God made the earth and the heavens. How the six days of Genesis 1 are meant (24-hour days, long ages, a literary frame, or God’s workdays in analogy) is one of the most debated questions. See the views on Day 1.',
       refs: ['Genesis 1:5', 'Genesis 2:4', 'Exodus 20:11'], seeAlso: ['evening-morning', 'sabbath']
     },
     {
@@ -62,17 +62,17 @@
       refs: ['Genesis 1:7', 'Psalm 148:4', 'Genesis 7:11'], seeAlso: ['expanse']
     },
     {
-      id: 'kinds', type: 'term', name: 'According to its kind',
+      id: 'kinds', type: 'term', name: 'After their kind',
       summary: 'A repeated phrase in Days 3, 5 and 6: plants, sea creatures, birds and land animals are described as appearing “after their kind.” It marks order and distinct created categories in the text. How the Hebrew “kind” (min) lines up with modern biological groupings is debated.',
       refs: ['Genesis 1:11', 'Genesis 1:21', 'Genesis 1:24'], seeAlso: ['blessing']
     },
     {
-      id: 'lights', type: 'theme', name: 'Lights for signs and seasons',
+      id: 'lights', type: 'theme', name: 'Lights to mark seasons',
       summary: 'Day 4’s lights rule the day and night and serve as “signs to mark seasons, days, and years.” The Hebrew for seasons (moedim) is also the word for Israel’s appointed festivals. Psalm 136:7-9 celebrates the same lights, and Deuteronomy 4:19 warns Israel not to worship them.',
       refs: ['Genesis 1:14', 'Psalm 136:7-9', 'Deuteronomy 4:19'], seeAlso: ['light']
     },
     {
-      id: 'sea-creatures', type: 'term', name: 'Great sea creatures (tanninim)',
+      id: 'sea-creatures', type: 'term', name: 'Large sea creatures (tanninim)',
       summary: 'The tanninim are made on Day 5 simply as creatures of God. Elsewhere the same word is used for sea monsters, as in Psalm 74:13, where God’s victory over them and over Leviathan (Psalm 74:14) is celebrated. In Genesis they are God’s creation, not a rival power.',
       refs: ['Genesis 1:21', 'Psalm 74:13-14', 'Psalm 148:7'], seeAlso: ['blessing']
     },
@@ -108,12 +108,12 @@
     },
     {
       id: 'lord-god', type: 'term', name: 'The LORD God (Yahweh Elohim)',
-      summary: 'Genesis 2:4 first joins God’s personal name (YHWH, printed LORD in small capitals in the ESV) with Elohim. Exodus 3:14-15 connects the name with “I AM WHO I AM.” Genesis 1:1–2:3 uses Elohim. From 2:4 the narrator generally uses the combined name Yahweh Elohim, while the serpent and the woman say ‘God’ in Genesis 3. Critical scholars link the change to different sources, and many others to a change of emphasis from Creator to covenant God.',
+      summary: 'Genesis 2:4 first joins God’s personal name (YHWH, “Yahweh” in the World English Bible, printed LORD in many English Bibles) with Elohim. Exodus 3:14-15 connects the name with “I AM WHO I AM.” Genesis 1:1–2:3 uses Elohim. From 2:4 the narrator generally uses the combined name Yahweh Elohim, while the serpent and the woman say ‘God’ in Genesis 3. Critical scholars link the change to different sources, and many others to a change of emphasis from Creator to covenant God.',
       refs: ['Genesis 2:4', 'Exodus 3:14-15'], seeAlso: ['god-elohim']
     },
     {
       id: 'breath-of-life', type: 'term', name: 'Breath of life',
-      summary: 'God breathes into the man’s nostrils and he becomes a living creature (2:7). The flood account describes people and other land creatures as having “the breath of the spirit of life” (Genesis 7:21–22), so the breath marks the gift of life, while the image of God sets humans apart. Job 33:4 says the Spirit of God and the breath of the Almighty give him life.',
+      summary: 'God breathes into the man’s nostrils and he becomes a living soul (2:7). The flood account describes people and other land creatures as having “the breath of the spirit of life” (Genesis 7:21–22), so the breath marks the gift of life, while the image of God sets humans apart. Job 33:4 says the Spirit of God and the breath of the Almighty give him life.',
       refs: ['Genesis 2:7', 'Genesis 7:22', 'Job 33:4'], seeAlso: ['adam', 'spirit-of-god']
     },
     {
@@ -162,8 +162,8 @@
       refs: ['Genesis 2:19-20', 'Genesis 1:5'], seeAlso: ['dominion', 'helper']
     },
     {
-      id: 'helper', type: 'term', name: 'Helper fit for him (ezer kenegdo)',
-      summary: 'Hebrew ezer means helper and is used most often of God as Israel’s help (Psalm 121:1-2; Psalm 33:20), so it does not imply lesser worth. Kenegdo means “corresponding to him”: a counterpart. The woman is the answer to the man’s aloneness, not an afterthought.',
+      id: 'helper', type: 'term', name: 'A helper comparable to him (ezer kenegdo)',
+      summary: 'Hebrew ezer means helper and is used most often of God as Israel’s help (Psalm 121:1-2; Psalm 33:20), so it does not imply lesser worth. Kenegdo means roughly corresponding to him: a counterpart. The woman is the answer to the man’s aloneness, not an afterthought.',
       refs: ['Genesis 2:18', 'Psalm 121:1-2', 'Psalm 33:20'], seeAlso: ['eve', 'one-flesh']
     },
     {

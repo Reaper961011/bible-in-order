@@ -84,7 +84,7 @@
       title: 'The Twelve Spies',
       ref: 'Numbers 13:1-14:45',
       quote: 'we are well able to overcome it',
-      bibleDate: 'In the wilderness of Paran (13:3), at “the season of the first ripe grapes” (13:20)',
+      bibleDate: 'In the wilderness of Paran (13:3), at “the time of the first-ripe grapes” (13:20)',
       approxDate: null,
       mood: { skyTop: '#161a14', skyBottom: '#c0a860', hill: '#0a0c08', stars: 0.1, sun: true },
       bridge: 'Once Miriam is back in the camp, Israel travels from Hazeroth to the wilderness of Paran. There the LORD tells Moses to send leaders to survey Canaan (Numbers 12:15-16, 13:1-3).',
@@ -163,7 +163,7 @@
       summary: 'Korah, a Levite descended from Kohath, joins Dathan, Abiram and On from Reuben and 250 leaders to challenge Moses and Aaron. They argue that the whole congregation is holy. Moses says the LORD will show whom he has chosen when they bring incense. He asks Korah and the other Levites why they are seeking the priesthood as well as the work they already have. Dathan and Abiram refuse Moses’ summons and accuse him of bringing them into the wilderness to die (16:1-18). At the LORD’s command the people move away from the rebels’ tents. Moses says the LORD will show that he sent him if the ground swallows the rebels. The ground opens and swallows Dathan, Abiram, their households, Korah’s followers and their goods. Fire from the LORD kills the 250 men offering incense. Eleazar uses their censers to cover the altar as a reminder that only Aaron’s descendants may burn incense before the LORD (16:23-40). The next day Israel blames Moses and Aaron for the deaths. A plague breaks out and stops when Aaron brings incense into the crowd and makes atonement (16:41-50). On the LORD’s instructions, Moses places twelve staffs in the Tent of Meeting, including Aaron’s for Levi. Only Aaron’s staff buds and bears almonds, so it is kept in the tent as a sign (17:1-11).',
       understand: {
         keywords: [
-          { term: 'Korah', meaning: 'Korah is a Levite of the family of Kohath (16:1), the family assigned to carry the sacred furnishings. Moses asks whether Korah and his fellow Levites are also seeking the priesthood (16:10). Numbers 26:11 notes that the sons of Korah did not die, and later psalms are headed “for the sons of Korah.”' },
+          { term: 'Korah', meaning: 'Korah is a Levite of the family of Kohath (16:1), the family assigned to carry the sacred furnishings. Moses asks whether Korah and his fellow Levites are also seeking the priesthood (16:10). Numbers 26:11 notes that the sons of Korah did not die, and later psalms are headed “by the sons of Korah.”' },
           { term: 'Aaron’s staff', meaning: 'The staff is the one for the tribe of Levi, set before the testimony among twelve (17:2-3). It “sprouted, budded, produced blossoms, and bore ripe almonds” overnight (17:8). It is kept as a token against the rebels (17:10).' },
           { term: 'the censers', meaning: 'The 250 men were testing their claim by offering incense, and the bronze censers were afterwards made into a plating for the altar (16:38-39).' }
         ],
@@ -313,7 +313,7 @@
       connect: [
         { ref: 'Deuteronomy 2:24-37', why: 'Moses tells the story again, saying the LORD delivered Sihon into their hands, and that Israel took the Amorite cities while staying clear of Ammon (2:37).' },
         { ref: 'Judges 11:19-27', why: 'Jephthah recounts to the king of Ammon how Israel asked Sihon for passage, was refused, and defeated him, and says the LORD gave them that land.' },
-        { ref: 'Psalm 136:17-22', why: 'The psalm lists the striking of great kings, Sihon and Og, among the works for which Israel gives thanks, “for his lovingkindness endures forever.”' }
+        { ref: 'Psalm 136:17-22', why: 'The psalm lists the striking of great kings, Sihon and Og, among the works for which Israel gives thanks, “for his loving kindness endures forever.”' }
       ],
       context: [],
       entryIds: [],

@@ -185,7 +185,7 @@
           { term: 'witness', meaning: 'The people are witnesses against themselves, and the great stone is set up as a witness that they heard the LORD’s words (24:22, 24:27).' }
         ],
         views: [
-          { name: '“You can’t serve the LORD”', summary: 'Joshua’s reply (24:19) has been read in more than one way. Adam Clarke takes it as a condition: they cannot serve the LORD unless they put away the foreign gods. Matthew Henry takes it as a warning against trusting in their own goodness. Spurgeon preached from it that people cannot serve a holy God without being changed.' },
+          { name: '“You can’t serve Yahweh”', summary: 'Joshua’s reply (24:19) has been read in more than one way. Adam Clarke takes it as a condition: they cannot serve the LORD unless they put away the foreign gods. Matthew Henry takes it as a warning against trusting in their own goodness. Spurgeon preached from it that people cannot serve a holy God without being changed.' },
           { name: 'A covenant like a treaty', summary: 'George Mendenhall argued that the chapter follows the pattern of Hittite treaties between a great king and his vassal, and Klaus Baltzer made a like study. Other scholars have challenged the link between one treaty form and any single biblical text. The likeness does not by itself date the chapter.' }
         ]
       },

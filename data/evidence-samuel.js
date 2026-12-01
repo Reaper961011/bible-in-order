@@ -35,7 +35,7 @@
           argument: '1 Samuel 17:4 calls Goliath a man of Gath. The town is now usually placed at Tell es-Safi.',
           evidence: 'The Encyclopaedia Judaica calls the identification much debated: two other mounds were excavated and lack the Iron Age remains expected, and the proposal it reports is Tell es-Safi, a large mound with much Philistine pottery. The excavators’ own project page says the question is now settled for most scholars.',
           caveat: 'This is a probable identification of a place, and nothing more. The two sources differ about how long the first dig lasted and how settled the matter is, and the second speaks for the team that digs there. Neither the pottery nor the size of the town says anything about Goliath or David.',
-          matters: 'It gives the name in the story a place on the map, within sight of the valley where the story is set.',
+          matters: 'It gives the name in the story a probable place on the map, which is all that is claimed for it here.',
           confidence: 'medium',
           connectsTo: ['endor-and-ziklag']
         },

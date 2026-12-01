@@ -225,7 +225,7 @@
       summary: 'The LORD tells Moses and Aaron what to do before Pharaoh. Aaron throws down his staff, and it becomes a snake. Pharaoh’s magicians do the same, but Aaron’s staff swallows theirs. Pharaoh refuses to listen. The LORD sends nine plagues. The Nile turns to blood, killing its fish and leaving the Egyptians unable to drink its water. Frogs cover the land, and Pharaoh promises to let Israel go if the LORD removes them. Once they die, he changes his mind. Aaron strikes the dust and it turns to lice, a sign the magicians cannot copy. Then flies swarm over Egypt except in Goshen, where Israel lives. A disease kills Egyptian livestock but spares Israel’s. Boils break out on people and animals. Before sending hail and lightning, the LORD warns the Egyptians to bring their people and livestock inside. The storm strikes those left in the fields and damages crops, but there is no hail in Goshen. Locusts eat what the hail left, and three days of darkness follow, while the Israelites have light at home. Pharaoh repeatedly refuses to release Israel. Pharaoh withdraws his promises when the plagues end, and the account also says that the LORD hardens his heart. After the darkness, Pharaoh says the people can go only if they leave their livestock. Moses refuses, and Pharaoh orders him away.',
       understand: {
         keywords: [
-          { term: 'the finger of God', meaning: 'What Pharaoh’s own magicians say about the plague the WEB calls lice, when they cannot copy it (8:18-19). The Hebrew is literally “the finger of God,” and the WEB renders it “God’s finger.”' },
+          { term: 'God’s finger', meaning: 'What Pharaoh’s own magicians say about the plague the WEB calls lice, when they cannot copy it (8:18-19). The Hebrew is literally “the finger of God,” and the WEB renders it “God’s finger.”' },
           { term: 'hardened heart', meaning: 'Exodus uses three different Hebrew words for the hardening. Pharaoh hardens his own heart (8:15, 8:32, 9:34), and the LORD is also said to harden it (9:12, 10:1). The LORD had told Moses beforehand that he would do so (4:21, 7:3).' },
           { term: 'sign and wonder', meaning: 'The plagues are called signs and wonders (7:3). They are meant to show who the LORD is, to Israel and to Egypt (7:5, 9:14-16).' },
           { term: 'Goshen', meaning: 'The region where the Israelites live. Goshen is explicitly spared the flies (8:22) and hail (9:26). The text says Israel’s livestock survive (9:4-7) and the Israelites have light at home (10:23). Genesis 47:6 puts Goshen in the best part of Egypt.' }
@@ -380,7 +380,7 @@
       },
       connect: [
         { ref: 'Revelation 15:2-4', why: 'In John’s vision those who have conquered the beast stand by a sea of glass and sing the song of Moses, the servant of God, and the song of the Lamb.' },
-        { ref: 'Psalm 118:14', why: 'The psalmist takes up the opening line: “Yah is my strength and song, and he has become my salvation.”' },
+        { ref: 'Psalm 118:14', why: 'The psalmist takes up the opening line: “Yah is my strength and song. He has become my salvation.”' },
         { ref: 'Micah 6:4', why: 'Micah says God brought Israel up from the land of Egypt and sent before them Moses, Aaron and Miriam.' }
       ],
       context: [
